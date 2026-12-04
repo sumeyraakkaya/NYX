@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+python-multipart
+edge-tts
+google-genai
+librosa
+numpy
+tensorflow
+python-dotenv
